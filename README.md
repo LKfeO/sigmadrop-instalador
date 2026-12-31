@@ -6,7 +6,7 @@
 
 **Mande arquivos direto para o PC dos seus amigos, pelo Radmin VPN.**
 
-[**Baixar para Windows**](https://github.com/LKfeO/sigmadrop-instalador/releases/latest/download/Sigmadrop-Setup.exe) · [Passo a passo](#passo-a-passo) · [Atualizações](#atualizações) · [Problemas comuns](#problemas-comuns) · [Todas as versões](https://github.com/LKfeO/sigmadrop-instalador/releases)
+[**Baixar para Windows**](https://github.com/LKfeO/sigmadrop-instalador/releases/latest/download/Sigmadrop-Setup.exe) · [Passo a passo](#passo-a-passo) · [Configurações](#configurações) · [Atualizações](#atualizações) · [Problemas comuns](#problemas-comuns) · [Todas as versões](https://github.com/LKfeO/sigmadrop-instalador/releases)
 
 <img src="tela.png" width="820" alt="Sigmadrop com a lista de amigos, um pedido de envio e as transferências">
 
@@ -39,10 +39,23 @@ Arraste um arquivo em cima do nome do seu amigo. Ele aceita, e o arquivo aparece
 ### 2. Mande um arquivo
 
 1. Ligue o Radmin VPN e abra o Sigmadrop.
-2. Copie o seu IP, no topo da janela, e mande para o seu amigo. Ele começa com 26.
-3. Cole o IP dele embaixo da lista e clique em **Adicionar**. Ele precisa fazer o mesmo com o seu.
-4. Quando a bolinha dele ficar verde, arraste os arquivos em cima do nome.
-5. Ele tem 2 minutos para clicar em **Aceitar**. O arquivo vai para `Downloads\Sigmadrop`.
+2. Clique na engrenagem, no canto de baixo, e abra **Adicionar amigos**. Copie o seu IP e mande para o seu amigo. Ele começa com 26.
+3. Cole o IP dele no campo e clique em **Adicionar**. Ele precisa fazer o mesmo com o seu.
+4. Quando a bolinha dele acender, arraste os arquivos em cima do nome. Para mandar para várias pessoas, solte no campo do meio, marque quem vai receber no quadradinho ao lado do nome e clique em **Enviar**.
+5. Ele tem 2 minutos para clicar em **Aceitar** e escolher a pasta onde salvar.
+
+Nas transferências, o que você mandou fica à direita e o que recebeu, à esquerda. Clique em um amigo para ver só as dele.
+
+## Configurações
+
+Clique na engrenagem, no canto de baixo da janela.
+
+- **Perfil:** o nome que os seus amigos veem.
+- **Envios:** escolher a pasta a cada arquivo ou usar sempre a mesma, aceitar automaticamente de quem você marcar e limitar a velocidade.
+- **Histórico:** guardar a lista de transferências ou apagar.
+- **Geral:** continuar aberto perto do relógio e abrir com o Windows. O Sigmadrop só recebe arquivos enquanto está aberto.
+- **Aparência:** tema claro ou escuro, cor, tamanho e modo compacto.
+- **Notificações:** quais avisos aparecem, e se têm som.
 
 ## Atualizações
 
@@ -60,6 +73,9 @@ Ele precisa adicionar o seu IP no Sigmadrop dele.
 
 **Meu amigo não aparece online ou o envio não chega**<br>
 Confira se os dois estão na mesma rede do Radmin VPN e se o firewall do Windows permite o Sigmadrop.
+
+**Quero mandar uma pasta**<br>
+Compacte a pasta antes: clique nela com o botão direito e escolha a opção de compactar em ZIP. Depois mande o arquivo.
 
 **A velocidade fica em zero para quem manda**<br>
 O seu amigo provavelmente está com uma versão antiga. Atualizem os dois.
